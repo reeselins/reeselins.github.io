@@ -249,8 +249,8 @@ li.hours {
 }
 
 nav ul li a:hover {
-     background-color: rgb(248, 228, 180);
-     color: rgb(78, 87, 132);
+    background-color: rgb(248, 228, 180);
+    color: rgb(78, 87, 132);
     outline: 2px solid rgb(78, 87, 132);
 }
 
@@ -279,8 +279,9 @@ p.slogan {
     font-family: Tzimmes;
     font-style: italic;
     font-weight: bold;
-    margin: 4rem 1rem 7rem 2rem;
+    margin: 3rem 2rem 3rem 2rem;
     color: rgb(222, 187, 82);
+    text-align: center;
 }
 
 footer {
@@ -293,6 +294,10 @@ footer {
     background-color: rgb(165, 130, 101);
     padding: 1rem 1rem 0rem 1rem;
 
+}
+
+.home-address {
+    text-align: center;
 }
 
 address p {
@@ -338,78 +343,72 @@ footer p {
         max-width: 10em;
     }
 }
- 
-  .cardphoto img {
+
+.cardphoto img {
     display: block;
-    max-width: 100%; /* makes image responsive if needed but makes sure it doesn't stretch */
-  }
- 
-  /* make the Section class cards here.  */
- 
-  .cards {
+    max-width: 100%;
+}
+
+.cards {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     margin-bottom: 50px;
-  }
- 
-  /* make the card flex. The default is row so change flex direction to vertical. */
-  .card {
-    background-color: white;
+}
+
+.card {
+    background-color: rgb(255, 233, 189);
     display: flex;
     flex-direction: column;
     margin: 10px;
-    min-width: 250px;
-    max-width: 350px;
+    min-width: 230px;
+    max-width: 270px;
     border-radius: 0.5rem;
     border-style: solid;
-    border-width: 2px;
+    border-width: 3px;
     border-color: rgb(78, 87, 132);
     box-shadow: 0 0 2px 5px rgba(78, 87, 132, 0.2);
     position: relative;
     top: 0;
-  }
-  .card:hover {
+}
+
+.card:hover {
     transition: all 0.1s ease-in;
     top: -2px;
-    box-shadow: 0 4px 5px rgba(78, 87, 132, 0.4);
-  }
- 
-  .cardphoto {
+    box-shadow: 0 4px 5px rgba(78, 87, 132, 0.6);
+}
+
+.cardphoto {
     max-height: 250px;
     overflow: hidden;
-  }
- 
-  .cardarticle {
-    padding: 2.5rem;
+}
+
+.cardarticle {
+    padding: 1.9rem;
+    margin: 0;
     flex-grow: 1;
-  }
- 
-  /* typography */
-  .cardh3 {
-    font-size: 2rem;
+}
+
+.cardh3 {
+    font-size: 1.5em;
     margin: 0;
     color: rgb(78, 87, 132);
-  }
- 
-  .card p {
-    font-size: 1rem;
-    line-height: 1.5;
-  }
- 
-  .card footer {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: rgb(255, 255, 255);
-    text-transform: uppercase;
-    margin: 0;
-    text-align: center;
-  }
+}
 
-  .cardh3 h3{
-      color: rgb(78, 87, 132);
-  }
- 
-  .card p {
-      color: rgb(78, 87, 132);
-  }
+.card p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+.card footer {
+    color: transparent;
+    background-color: rgb(165, 130, 101);
+}
+
+.cardh3 h3 {
+    color: rgb(78, 87, 132);
+}
+
+.card p {
+    color: rgb(47, 53, 82);
+}
