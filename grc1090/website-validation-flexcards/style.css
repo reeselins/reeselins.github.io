@@ -141,6 +141,11 @@ h2 {
     font-size: 2em;
     margin: 1.5rem 0rem 0rem 1rem;
     color: rgb(67, 75, 123);
+    text-align: center;
+}
+
+main.menu h2 {
+    text-decoration: underline;
 }
 
 h3 {
@@ -149,6 +154,7 @@ h3 {
     font-size: 1.5em;
     margin: 2rem 0rem 1rem 1rem;
     color: rgb(67, 75, 123);
+    text-align: center;
 }
 
 
@@ -244,6 +250,7 @@ li.hours {
     margin: 0.5rem 0rem 1.5rem 0rem;
     font-family: chaparral;
     font-weight: bold;
+    text-align: center;
 }
 
 nav ul li a:hover {
@@ -263,7 +270,7 @@ nav ul li a {
     font-family: Tzimmes-heavy;
     background-color: rgb(78, 87, 132);
     margin: 1rem 0rem 1rem 1rem;
-    padding: 0.5rem;
+    padding: 10px;
 }
 
 nav ul li.selected a {
@@ -312,6 +319,7 @@ main address {
 article address {
     margin: 0rem 0rem 0rem 0rem;
     color: rgb(112, 87, 68);
+    text-align: center;
 }
 
 footer p {
