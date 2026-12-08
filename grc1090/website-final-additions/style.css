@@ -115,6 +115,14 @@ body {
     font-family: sans-serif;
     background-color: rgb(198, 163, 93);
     margin: auto;
+    opacity: 0;
+    animation: fadeIn 2.0s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
 }
 
 img {
@@ -260,6 +268,11 @@ nav ul li a:hover {
     background-color: rgb(248, 228, 180);
     color: rgb(78, 87, 132);
     outline: 2px solid rgb(78, 87, 132);
+}
+
+nav ul li a {
+    outline: 2px solid transparent;
+    transition: background-color 0.75s ease, color 0.75s ease, outline-color 0.75s ease;
 }
 
 nav ul li {
