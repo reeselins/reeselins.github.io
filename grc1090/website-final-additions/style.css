@@ -296,13 +296,14 @@ nav ul li.selected a {
 
 
 p.slogan {
-    font-size: 4.5em;
+    font-size: 3.0em;
     font-family: Tzimmes;
     font-style: italic;
     font-weight: bold;
     margin: 3rem 2rem 3rem 2rem;
     color: rgb(191, 158, 60);
     text-align: center;
+    line-height: 1.2em;
 }
 
 footer {
@@ -363,6 +364,10 @@ footer p {
     header img {
         max-width: 11em;
     }
+
+    p.slogan {
+        font-size: 3.7em;
+    }
 }
 
 .cardphoto img {
@@ -414,6 +419,7 @@ footer p {
 .card p {
     font-size: 1em;
     line-height: 1.5;
+    margin-bottom: 2.2rem;
 }
 
 .card footer {
